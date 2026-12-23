@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "farmabot",
+  "version": "${version}",
+  "name": "Farma Bot",
+  "description": "Bot do farmy sniferow na anarchia.gg: sadzi, zbiera, karmi, odklada do skrzynek.",
+  "authors": ["Farma Bot"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.farmabot.FarmaBotClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
