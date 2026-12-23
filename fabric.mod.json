@@ -1,0 +1,10 @@
+package net.example;
+
+import net.fabricmc.api.ModInitializer;
+
+public class ExampleMod implements ModInitializer {
+    @Override
+    public void onInitialize() {
+        System.out.println("Moj pierwszy mod Fabric 1.21.6 dziala!");
+    }
+}
